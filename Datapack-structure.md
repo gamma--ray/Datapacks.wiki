@@ -1,4 +1,4 @@
-# Files structure
+# File structure
 
 Minecraft datapacks use following file structure:
 
@@ -25,4 +25,12 @@ data/
                └─── {tag}.json
 ```
 
-## pack.mcmeta
+## Further reading
+* [[pack.mcmeta]]
+* [[Namespaces]]
+* [[Advancements]]
+* [[Functions]]
+* [[Loot tables]]
+* [[Recipies]]
+* [[Structures]]
+* [[Tags]]
