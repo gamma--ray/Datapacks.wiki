@@ -1,10 +1,12 @@
 ## pack.mcmeta file structure
 
 ```json
-{
-    pack_format:0000,
-    description:"xxxx"
-}
+   {
+       "pack": {
+           "pack_format": 0000,
+           "description": "xxxx"
+       }
+   }
 ```
 
 ## Fields
